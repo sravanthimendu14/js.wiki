@@ -9,7 +9,7 @@ In each of these environments, different data values and functions are available
 # Is JavaScript Interpreted or Compiled ?
 
 JavaScript is an interpreted language, and to understand this, it’s important to clarify the concepts of interpreters, compilers, and JIT (Just-In-Time) compilers:
-•	* **Interpreter**: An Interpreter directly executes instructions written in a programming or scripting language without previously converting them to an object code or machine code.
+•	**Interpreter**: An Interpreter directly executes instructions written in a programming or scripting language without previously converting them to an object code or machine code.
 •	**Compiler**: A compiler takes an entire program and converts it into object code which is typically stored in a file. The object code is also referred as binary code and can be directly executed by the machine after linking. 
 •	**JIT compiler**: A JIT compiler first converts the whole code to byte code and then uses the compiler at runtime to convert the code into machine-readable code. JIT compiler helps in faster execution.
 •	console.log("Hello");
