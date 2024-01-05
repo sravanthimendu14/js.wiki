@@ -6,7 +6,7 @@ In each of these environments, different data values and functions are available
 •	Front-end JavaScript applications are executed in a browser’s runtime environment and have access to the window object.
 •	Back-end JavaScript applications are executed in the Node runtime environment and have access to the file system, databases, and networks attached to the server.
 
-Is JavaScript Interpreted or Compiled ?
+**Is JavaScript Interpreted or Compiled ?**
 
 JavaScript is an interpreted language, and to understand this, it’s important to clarify the concepts of interpreters, compilers, and JIT (Just-In-Time) compilers:
 •	Interpreter: An Interpreter directly executes instructions written in a programming or scripting language without previously converting them to an object code or machine code.
