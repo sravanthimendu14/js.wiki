@@ -6,7 +6,7 @@ In each of these environments, different data values and functions are available
 •	Front-end JavaScript applications are executed in a browser’s runtime environment and have access to the window object.
 •	Back-end JavaScript applications are executed in the Node runtime environment and have access to the file system, databases, and networks attached to the server.
 
-**Is JavaScript Interpreted or Compiled ?**
+# Is JavaScript Interpreted or Compiled ?
 
 JavaScript is an interpreted language, and to understand this, it’s important to clarify the concepts of interpreters, compilers, and JIT (Just-In-Time) compilers:
 •	Interpreter: An Interpreter directly executes instructions written in a programming or scripting language without previously converting them to an object code or machine code.
@@ -17,9 +17,9 @@ JavaScript is an interpreted language, and to understand this, it’s important 
 •	    console.log(hello);
 •	}
 
-Output: We can see the interpreter behavior in the above code example, here first Hello is printed at the console and then an error is reported. This output strongly supports the fact that JavaScript is an interpreted language.
+**Output**: We can see the interpreter behavior in the above code example, here first Hello is printed at the console and then an error is reported. This output strongly supports the fact that JavaScript is an interpreted language.
 
-Note : JavaScript code is being executed line by line because of the parsing phase but the whole code is compiled at once to convert it to machine-readable code before execution. This shows that JavaScript is a Just-In-Time compiled language that uses an interpreter in its first phase.
+**Note** : JavaScript code is being executed line by line because of the parsing phase but the whole code is compiled at once to convert it to machine-readable code before execution. This shows that JavaScript is a Just-In-Time compiled language that uses an interpreter in its first phase.
 
 
 
