@@ -17,9 +17,13 @@ JavaScript is an interpreted language, and to understand this, it’s important 
 •	**JIT compiler**: A JIT compiler first converts the whole code to byte code and then uses the compiler at runtime to convert the code into machine-readable code. JIT compiler helps in faster execution.
 
 •	console.log("Hello");
+
 •	for(var i = 0;i<4;i++) {
+
 •	    console.log(hello);
+
 •	}
+
 
 **Output**: We can see the interpreter behavior in the above code example, here first Hello is printed at the console and then an error is reported. This output strongly supports the fact that JavaScript is an interpreted language.
 
