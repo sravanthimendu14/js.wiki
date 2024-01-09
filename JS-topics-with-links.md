@@ -7,3 +7,6 @@ https://www.geeksforgeeks.org/functions-in-javascript/
 
 # Arrow functions
 https://www.geeksforgeeks.org/es6-arrow-function/
+
+# Async/await
+https://www.geeksforgeeks.org/async-await-function-in-javascript/
