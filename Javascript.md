@@ -241,6 +241,27 @@ It is similar to Call stack , where it stores in a order of function calls.
 •	It takes too much time to execute compared to the stack.
 •	Memory management is more complicated in heap memory as it is used globally.
 
+# ES6 features
+1.	Arrow Functions
+2.	Object Literals
+3.	let and const
+4.	Template Literals
+5.	Destructuring
+6.	Spread Operator
+
+# ES7 Features
+1.	Array Includes
+2.	Exponential Operator
+
+# ES8 Features
+1.	Async/Await
+2.	Object.values() / Object.entries()
+
+
+# ES9 Features
+1.	Rest/Spread Properties
+
+
 
 
 
