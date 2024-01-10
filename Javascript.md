@@ -28,12 +28,46 @@ JavaScript is an interpreted language, and to understand this, it’s important 
 
 # JavaScript Code Execution
 JavaScript is a synchronous  and single-threaded language. To know behind the scene of how JavaScript code gets executed internally, we have to know something called Execution Context and its role in the execution of JavaScript code.
-Execution Context: Everything in JavaScript is wrapped inside Execution Context, which is an abstract concept (can be treated as a container) that holds the whole information about the environment within which the current JavaScript code is being executed.
+
+**Execution Context**: Everything in JavaScript is wrapped inside Execution Context, which is an abstract concept (can be treated as a container) that holds the whole information about the environment within which the current JavaScript code is being executed.
 Now, an Execution Context has two components and JavaScript code gets executed in two phases.
 
 •	**Memory Allocation Phase**: In this phase, all the functions and variables of the JavaScript code get stored as a key-value pair inside the memory component of the execution context. In the case of a function, JavaScript copied the whole function into the memory block but in the case of variables, it assigns undefined as a placeholder.
 
 •	**Code Execution Phase**: In this phase, the JavaScript code is executed one line at a time inside the Code Component (also known as the Thread of execution) of Execution Context. 
+
+# Closure in JavaScript
+JavaScript closure is a feature that allows inner functions to access the outer scope of a function.
+
+**Example 1:**
+function Test() {
+    let b = 1;
+    function inner() {
+        return b;
+    }
+    return inner;
+}
+let get_func_inner = Test();
+ 
+console.log(get_func_inner()); // 1
+console.log(get_func_inner());
+console.log(get_func_inner());
+
+**Example 2: **
+function Test(outer_arg) {
+ 
+    function inner(inner_arg) {
+        return outer_arg + inner_arg;
+    }
+    return inner;
+}
+let get_func_inner = Test(5);
+ 
+console.log(get_func_inner(4)); // 
+console.log(get_func_inner(3));
+
+
+
 
 
 
